@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satya — Freelance Web Developer</title>
+  <meta name="description"
+    content="Independent freelance web developer crafting clean, luxury editorial websites and responsive storefronts with HTML, CSS, and Vanilla JavaScript.">
+
+  <!-- Typography: High-contrast editorial serif + refined sans-serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== HEADER & NAVIGATION ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Satya — Home">
+        <span class="brand-name">Satya</span>
+        <span class="brand-sub">Web Studio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#screenshots">Screenshots</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link nav-link--cta" href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="mobileNav">
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" hidden></div>
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-nav-header">
+      <span class="brand-name">Satya</span>
+      <button class="icon-close" id="menuClose" type="button" aria-label="Close navigation menu">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a class="mobile-nav-link" href="#top">Home</a>
+      <a class="mobile-nav-link" href="#services">Services</a>
+      <a class="mobile-nav-link" href="#work">Work</a>
+      <a class="mobile-nav-link" href="#screenshots">Screenshots</a>
+      <a class="mobile-nav-link" href="#about">About</a>
+      <a class="mobile-nav-link" href="#contact">Contact</a>
+    </nav>
+    <div class="mobile-nav-footer">
+      <p class="eyebrow">Availability</p>
+      <p class="mobile-nav-note">Accepting new freelance web development projects.</p>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- ===================== HERO / INTRODUCTION ===================== -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Independent Web Developer &middot; Available for Projects</p>
+          <h1 class="hero-title">
+            Quiet Craft,<br>
+            <em>Thoughtful</em> Websites
+          </h1>
+          <p class="hero-lead">
+            I am <strong>Satya</strong>, a freelance web developer building clean,
+            responsive, and editorial websites for modern brands, studios, and growing businesses.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="../boutique%20website/index.html">View Demo Project</a>
+            <a class="btn btn--outline" href="#contact">Start a Conversation</a>
+          </div>
+        </div>
+
+        <dl class="hero-meta reveal">
+          <div class="hero-meta-item">
+            <dt class="eyebrow">Focus</dt>
+            <dd>Luxury &amp; Editorial Web Design</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt class="eyebrow">Core Stack</dt>
+            <dd>HTML5 &middot; CSS3 &middot; Vanilla JS</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt class="eyebrow">Featured Showcase</dt>
+            <dd>AURA BOUTIQUE (Demo Project)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Capabilities</p>
+          <h2 class="section-title">Website Development Services</h2>
+          <p class="section-subtitle">
+            Purposeful front-end development tailored to businesses that value clarity,
+            speed, and refined visual presentation.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-index">01</span>
+            <h3 class="service-title">Bespoke Brand Websites</h3>
+            <p class="service-text">
+              Editorial multi-page and single-page websites crafted around your typography,
+              imagery, and voice so your brand feels established from the first impression.
+            </p>
+            <p class="service-detail">Landing pages &middot; Studio sites &middot; Portfolios</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-index">02</span>
+            <h3 class="service-title">E-Commerce Storefront UI</h3>
+            <p class="service-text">
+              Clean shopping interfaces featuring refined navigation, category and size filtering,
+              sorting controls, and calm product presentation across every screen size.
+            </p>
+            <p class="service-detail">Catalogs &middot; Lookbooks &middot; Product layouts</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-index">03</span>
+            <h3 class="service-title">Redesign &amp; Responsive Polish</h3>
+            <p class="service-text">
+              Transforming dated or cluttered websites into crisp, modern, mobile-friendly
+              experiences with improved visual hierarchy and intuitive navigation.
+            </p>
+            <p class="service-detail">Mobile-first &middot; Spacing &middot; Typography systems</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-index">04</span>
+            <h3 class="service-title">Clean Code &amp; Maintenance</h3>
+            <p class="service-text">
+              Lightweight HTML, CSS, and Vanilla JavaScript builds designed for fast load times,
+              accessibility basics, straightforward handoff, and easy future updates.
+            </p>
+            <p class="service-detail">Semantic markup &middot; QA &middot; Ongoing updates</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED DEMO PROJECT ===================== -->
+    <section class="section section--surface" id="work">
+      <div class="container">
+        <div class="project-top reveal">
+          <div class="project-heading">
+            <div class="badge-row">
+              <span class="badge badge--dark">Demo Project</span>
+              <span class="badge badge--light">Concept Storefront</span>
+            </div>
+            <h2 class="section-title project-title">AURA BOUTIQUE</h2>
+            <p class="section-subtitle">
+              A self-initiated fashion boutique concept website created to demonstrate
+              editorial web design, structured catalog UI, and refined client inquiry flows.
+              <strong>This is a demo project, not a real client commission.</strong>
+            </p>
+          </div>
+
+          <dl class="project-specs">
+            <div class="spec-row">
+              <dt>Project Status</dt>
+              <dd>Demo Concept (Self-Initiated)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Role</dt>
+              <dd>Design &amp; Front-End Development</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Pages Built</dt>
+              <dd>Home, Shop Collection, Client Concierge</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Technology</dt>
+              <dd>HTML5, CSS3, Vanilla JavaScript</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive View Switcher -->
+        <div class="showcase reveal">
+          <div class="showcase-bar">
+            <div class="view-tabs" role="tablist" aria-label="AURA BOUTIQUE page previews">
+              <button class="view-tab is-active" type="button" role="tab" id="tab-home" aria-selected="true"
+                aria-controls="showcasePanel" data-index="0">
+                <span class="tab-num">01</span> Home
+              </button>
+              <button class="view-tab" type="button" role="tab" id="tab-shop" aria-selected="false"
+                aria-controls="showcasePanel" data-index="1">
+                <span class="tab-num">02</span> Shop
+              </button>
+              <button class="view-tab" type="button" role="tab" id="tab-contact" aria-selected="false"
+                aria-controls="showcasePanel" data-index="2">
+                <span class="tab-num">03</span> Contact
+              </button>
+            </div>
+
+            <button class="btn-text" id="openCurrentLightbox" type="button">
+              Inspect Fullscreen <span aria-hidden="true">&nearr;</span>
+            </button>
+          </div>
+
+          <div class="browser-frame" id="showcasePanel" role="tabpanel" aria-labelledby="tab-home">
+            <div class="browser-chrome">
+              <span class="chrome-dots" aria-hidden="true">
+                <i></i><i></i><i></i>
+              </span>
+              <span class="chrome-address" id="showcaseAddress">aura-boutique-demo / home</span>
+              <span class="chrome-label">Demo Preview</span>
+            </div>
+            <button class="showcase-image-btn" id="showcaseImageBtn" type="button"
+              aria-label="Open AURA BOUTIQUE homepage screenshot in fullscreen viewer">
+              <img id="showcaseImage" src="assets/aura-home.png"
+                alt="AURA BOUTIQUE demo homepage featuring editorial hero imagery, centered serif wordmark, navigation bar, and call-to-action buttons"
+                width="1837" height="913">
+            </button>
+          </div>
+
+          <div class="showcase-caption-row">
+            <p class="showcase-caption" id="showcaseCaption">
+              <strong>Editorial Homepage:</strong> Announcement bar, centered serif wordmark,
+              minimal navigation with search and bag badge, and a full-bleed campaign hero with dual CTAs.
+            </p>
+          </div>
+        </div>
+
+        <!-- Key Features Grid -->
+        <div class="highlights-grid reveal">
+          <div class="highlight-item">
+            <h3 class="highlight-title">Restrained Luxury System</h3>
+            <p class="highlight-text">
+              Warm ivory canvas, sharp architectural corners, 1px hairline dividers, and a
+              serif/sans-serif pairing establish a cohesive boutique atmosphere.
+            </p>
+          </div>
+          <div class="highlight-item">
+            <h3 class="highlight-title">Structured Collection UX</h3>
+            <p class="highlight-text">
+              Category counts, size selector buttons, sort dropdown, and clean status tags
+              make browsing six curated pieces effortless and scannable.
+            </p>
+          </div>
+          <div class="highlight-item">
+            <h3 class="highlight-title">Concierge Contact Flow</h3>
+            <p class="highlight-text">
+              Two-column inquiry page separating showroom/direct information from a crisp white
+              contact form card designed to encourage inquiries.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECT SCREENSHOTS GALLERY ===================== -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Gallery &middot; Demo Project Captures</p>
+          <h2 class="section-title">AURA BOUTIQUE Screenshots</h2>
+          <p class="section-subtitle">
+            Click any screen below to inspect the layout details in a full-size viewer.
+            Keyboard navigation (Left, Right, Escape) is supported.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--featured reveal">
+            <button class="gallery-trigger" type="button" data-lightbox-index="0"
+              aria-label="Enlarge AURA BOUTIQUE Home page screenshot">
+              <div class="browser-chrome browser-chrome--compact">
+                <span class="chrome-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="chrome-address">01 &mdash; Home Page (Demo)</span>
+                <span class="chrome-label">View</span>
+              </div>
+              <img src="assets/aura-home.png" alt="AURA BOUTIQUE demo project home page screenshot" width="1837"
+                height="913" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption">
+              <span class="gallery-caption-title">01 / Homepage</span>
+              <span class="gallery-caption-desc">Full-bleed campaign hero, announcement bar, and minimalist
+                navigation.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <button class="gallery-trigger" type="button" data-lightbox-index="1"
+              aria-label="Enlarge AURA BOUTIQUE Shop page screenshot">
+              <div class="browser-chrome browser-chrome--compact">
+                <span class="chrome-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="chrome-address">02 &mdash; Shop Collection (Demo)</span>
+                <span class="chrome-label">View</span>
+              </div>
+              <img src="assets/aura-shop.png" alt="AURA BOUTIQUE demo project shop collection page screenshot"
+                width="1877" height="908" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption">
+              <span class="gallery-caption-title">02 / The Collection</span>
+              <span class="gallery-caption-desc">Category counts, size selector sidebar, sort dropdown, and 3-column
+                grid.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <button class="gallery-trigger" type="button" data-lightbox-index="2"
+              aria-label="Enlarge AURA BOUTIQUE Contact page screenshot">
+              <div class="browser-chrome browser-chrome--compact">
+                <span class="chrome-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="chrome-address">03 &mdash; Client Concierge (Demo)</span>
+                <span class="chrome-label">View</span>
+              </div>
+              <img src="assets/aura-contact.png" alt="AURA BOUTIQUE demo project contact page screenshot" width="1870"
+                height="870" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption">
+              <span class="gallery-caption-title">03 / Client Concierge</span>
+              <span class="gallery-caption-desc">Asymmetric layout pairing showroom details with an elevated inquiry
+                form card.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT & WORKFLOW ===================== -->
+    <section class="section section--dark" id="about">
+      <div class="container">
+        <div class="about-grid reveal">
+          <div class="about-copy">
+            <p class="eyebrow eyebrow--light">About</p>
+            <h2 class="section-title section-title--light">
+              Built with clarity, restraint, and attention to detail.
+            </h2>
+            <p class="about-text">
+              I am <strong>Satya</strong>, an independent web developer focused on crafting
+              dependable, aesthetically refined websites without unnecessary bloat. Every layout
+              begins with clear structure, balanced typography, and responsive behavior across
+              desktop, tablet, and mobile screens.
+            </p>
+            <p class="about-text">
+              Whether you need a sharp introduction for your brand, a clean product showcase,
+              or a refresh of an existing website, my process stays transparent and straightforward.
+            </p>
+          </div>
+
+          <ol class="process-list">
+            <li class="process-item">
+              <span class="process-num">01</span>
+              <div>
+                <h3 class="process-title">Discovery &amp; Structure</h3>
+                <p class="process-text">Clarify your goals, target audience, content sections, and visual direction.</p>
+              </div>
+            </li>
+            <li class="process-item">
+              <span class="process-num">02</span>
+              <div>
+                <h3 class="process-title">Design &amp; Development</h3>
+                <p class="process-text">Build clean, responsive pages using HTML5, CSS3, and Vanilla JavaScript.</p>
+              </div>
+            </li>
+            <li class="process-item">
+              <span class="process-num">03</span>
+              <div>
+                <h3 class="process-title">Review &amp; Launch</h3>
+                <p class="process-text">Test navigation, mobile layouts, accessibility, and interactions before handoff.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Start a Project</h2>
+          <p class="section-subtitle">
+            Share a brief overview of your website goals, timeline, or redesign ideas.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-details reveal" aria-label="Contact details">
+            <div class="contact-block">
+              <h3 class="eyebrow">Availability</h3>
+              <p class="contact-value">Open for freelance inquiries</p>
+              <p class="contact-muted">Brand sites, demo storefronts, and responsive website builds.</p>
+            </div>
+
+            <div class="contact-block">
+              <h3 class="eyebrow">Direct Contact</h3>
+              <p class="contact-value">
+                <a class="contact-link" href="mailto:satya.webstudios@gmail.com">satya.webstudios@gmail.com</a>
+              </p>
+              <div class="contact-actions">
+                <button
+                  class="btn-text copy-email-btn"
+                  id="copyEmailBtn"
+                  type="button"
+                  data-email="satya.webstudios@gmail.com"
+                >
+                  Copy Email
+                </button>
+                <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+              </div>
+              <p class="contact-muted">Click the email to open your mail app, or copy it to your clipboard.</p>
+            </div>
+
+            <div class="contact-block">
+              <h3 class="eyebrow">Online Profiles</h3>
+              <!-- Editable Placeholder: Add your real GitHub, LinkedIn, or Instagram links here -->
+              <p class="contact-value contact-placeholder">Your social &amp; portfolio links (to be added)</p>
+              <p class="contact-muted">No sample links are included—add your verified profile URLs when ready.</p>
+            </div>
+          </aside>
+
+          <div class="contact-card reveal">
+            <p class="eyebrow">Project Inquiry</p>
+            <h3 class="contact-card-title">Tell me about your website</h3>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label class="form-label" for="fullName">Full Name <span aria-hidden="true">*</span></label>
+                  <input class="form-input" id="fullName" name="fullName" type="text" placeholder="Your name"
+                    autocomplete="name" required>
+                  <span class="field-error" id="fullNameError" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="email">Email <span aria-hidden="true">*</span></label>
+                  <input class="form-input" id="email" name="email" type="email" placeholder="Your email address"
+                    autocomplete="email" required>
+                  <span class="field-error" id="emailError" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="service">Project Type</label>
+                <select class="form-input form-select" id="service" name="service">
+                  <option value="Bespoke Brand Website">Bespoke Brand Website</option>
+                  <option value="E-Commerce Storefront UI">E-Commerce Storefront UI</option>
+                  <option value="Website Redesign">Website Redesign &amp; Polish</option>
+                  <option value="Maintenance & Updates">Clean Code &amp; Maintenance</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="message">Project Details <span aria-hidden="true">*</span></label>
+                <textarea class="form-input form-textarea" id="message" name="message" rows="5"
+                  placeholder="Share what you are building, desired pages, or your target timeline."
+                  required></textarea>
+                <span class="field-error" id="messageError" role="alert"></span>
+              </div>
+
+              <div class="form-footer">
+                <button class="btn btn--primary" type="submit">Send Inquiry</button>
+                <p class="form-note">
+                  Front-end demo form with validation—connect a form backend or email endpoint before going live.
+                </p>
+              </div>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Satya</span>
+        <span class="footer-tagline">Independent Web Developer</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p>&copy; <span id="currentYear"></span> Satya. All rights reserved.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX MODAL ===================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog" role="document">
+      <div class="lightbox-header">
+        <div>
+          <p class="eyebrow eyebrow--light" id="lightboxCounter">01 / 03 &middot; Demo Project</p>
+          <h2 class="lightbox-title" id="lightboxTitle">AURA BOUTIQUE — Homepage</h2>
+        </div>
+        <button class="lightbox-close" id="lightboxClose" type="button"
+          aria-label="Close fullscreen preview">
+          <span>Close</span>
+          <span class="lightbox-close-icon" aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" type="button"
+          aria-label="Previous screenshot">
+          <span aria-hidden="true">&larr;</span>
+        </button>
+        <img id="lightboxImage" src="assets/aura-home.png" alt="">
+        <button class="lightbox-nav lightbox-nav--next" id="lightboxNext" type="button" aria-label="Next screenshot">
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+      </div>
+
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
